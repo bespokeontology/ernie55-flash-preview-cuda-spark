@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340">
+  <rect x="0" y="0" width="820" height="340" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="18" y="16" width="784" height="42" rx="6" fill="#0f172a"/>
+  <text x="32" y="42" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">Plate 3: CP2 64-Token Striped MLA KV &amp; LSE Combine</text>
+  <text x="32" y="80" font-family="sans-serif" font-size="12" fill="#334155">ConnectX-7 200GbE / NVLink ncclAllGather(O_r, m_r, l_r) exact online-softmax (cos=1.000000)</text>
+  <rect x="36" y="120" width="82" height="52" rx="5" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="77" y="144" text-anchor="middle" font-family="monospace" font-size="11" fill="#0f172a">Blk 0 (64t)</text>
+  <text x="77" y="162" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">Rank 0</text>
+  <rect x="130" y="120" width="82" height="52" rx="5" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="171" y="144" text-anchor="middle" font-family="monospace" font-size="11" fill="#0f172a">Blk 1 (64t)</text>
+  <text x="171" y="162" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">Rank 1</text>
+  <rect x="224" y="120" width="82" height="52" rx="5" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="265" y="144" text-anchor="middle" font-family="monospace" font-size="11" fill="#0f172a">Blk 2 (64t)</text>
+  <text x="265" y="162" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">Rank 0</text>
+  <rect x="318" y="120" width="82" height="52" rx="5" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="359" y="144" text-anchor="middle" font-family="monospace" font-size="11" fill="#0f172a">Blk 3 (64t)</text>
+  <text x="359" y="162" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">Rank 1</text>
+  <rect x="412" y="120" width="82" height="52" rx="5" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="453" y="144" text-anchor="middle" font-family="monospace" font-size="11" fill="#0f172a">Blk 4 (64t)</text>
+  <text x="453" y="162" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">Rank 0</text>
+  <rect x="506" y="120" width="82" height="52" rx="5" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="547" y="144" text-anchor="middle" font-family="monospace" font-size="11" fill="#0f172a">Blk 5 (64t)</text>
+  <text x="547" y="162" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">Rank 1</text>
+  <rect x="600" y="120" width="82" height="52" rx="5" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="641" y="144" text-anchor="middle" font-family="monospace" font-size="11" fill="#0f172a">Blk 6 (64t)</text>
+  <text x="641" y="162" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">Rank 0</text>
+  <rect x="694" y="120" width="82" height="52" rx="5" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="735" y="144" text-anchor="middle" font-family="monospace" font-size="11" fill="#0f172a">Blk 7 (64t)</text>
+  <text x="735" y="162" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">Rank 1</text>
+  <rect x="180" y="212" width="460" height="56" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="410" y="244" text-anchor="middle" font-family="monospace" font-size="12" fill="#14532d">ncclAllGather(O_r, m_r, l_r) -> Online-Softmax LSE Combine</text>
+</svg>

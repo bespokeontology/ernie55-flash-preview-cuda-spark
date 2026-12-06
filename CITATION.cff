@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+title: "ERNIE-5.5-Flash-Preview CUDA & DGX Spark Engine (v1.0.0-cuda-sm120-sm121a-tp2): Pure-C++17/CUDA TP2+EP2+CP2 WHT128-HLUT4 Runtime"
+message: "If you use this software, CUDA kernels, or verification methodology, please cite this release and Baidu's upstream ERNIE-5.5-Flash-Preview."
+type: software
+version: "v1.0.0-cuda-sm120-sm121a-tp2"
+date-released: "2026-12-06"
+repository-code: "https://github.com/bespokeontology/ernie55-flash-preview-cuda-spark"
+url: "https://github.com/bespokeontology/ernie55-flash-preview-cuda-spark/releases/tag/v1.0.0-cuda-sm120-sm121a-tp2"
+license: Apache-2.0
+authors:
+  - name: "bespoke ontology"
+    affiliation: "the kitchen"
+  - name: "Baidu ERNIE 5.5 Flash Preview"
+    affiliation: "Upstream Architecture & Co-Engineering"
+  - name: "Google Gemini"
+    affiliation: "Google DeepMind (Gemini Carbon & Gemini Neon & Antigravity)"
+keywords:
+  - "ERNIE-5.5-Flash-Preview"
+  - "WHT128-HLUT4"
+  - "CUDA"
+  - "Blackwell"
+  - "SM120"
+  - "SM121a"
+  - "RTX PRO 6000"
+  - "DGX Spark"
+  - "GB10"
+  - "TP2"
+  - "CP2"
+  - "EP2"
+  - "DSpark"
+  - "FlashIndexer"
+  - "1M Context"
+  - "Pure C++"
+references:
+  - type: software
+    title: "ERNIE-5.5-Flash-Preview (Apache-2.0)"
+    authors:
+      - name: "Baidu ERNIE Team"
+    url: "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+  - type: dataset
+    title: "ERNIE-5.5-Flash-Preview-WHT128-HLUT4 (Wave-17, Apache-2.0)"
+    authors:
+      - name: "bespoke ontology"
+    url: "https://huggingface.co/kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4"
+abstract: >-
+  Pure-C++17 and Blackwell CUDA (sm_120 RTX PRO 6000 / RTX 5090 x86_64 and
+  sm_121a DGX Spark GB10 aarch64) inference engine for baidu/ERNIE-5.5-Flash-Preview
+  on the immutable Wave-17 WHT128-HLUT4 (4.125 bpw, 157.65 GiB) checkpoint.
+  Combines TP2 spine, EP2 MoE (256 experts/layer/rank), and CP2 64-token striped
+  lossless BF16 MLA KV with online-softmax LSE combine to fit full 300B +
+  1,048,576-token context within 93.30 GiB/rank, featuring in-register 32-lane
+  warp WHT128 butterflies, 1-cycle __shfl_sync HLUT4 16-centroid decoding,
+  mma.sync.aligned.m16n8k16 tensor-core prefill, Cut W17.5 M=8 speculative tree
+  verification, chunked 64 MiB pread UMA-direct loading, and Suite 64 FP64->FP32
+  1M RoPE anti-aliasing.
