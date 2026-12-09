@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340">
+  <rect x="0" y="0" width="820" height="340" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="18" y="16" width="784" height="42" rx="6" fill="#0f172a"/>
+  <text x="32" y="42" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">Plate 1: Wave-17 HLUT4 TP2+EP2+CP2 Memory Geometry</text>
+  <text x="32" y="80" font-family="sans-serif" font-size="12" fill="#334155">85.15 GiB/rank actual (93.30 GiB budget) with 1,048,576-token lossless BF16 KV</text>
+  <text x="32" y="124" font-family="sans-serif" font-size="12" fill="#0f172a">Spine + DSA (TP2)</text>
+  <rect x="210" y="104" width="520" height="28" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="104" width="66" height="28" rx="4" fill="#2563eb"/>
+  <text x="286" y="123" font-family="monospace" font-size="12" fill="#0f172a">9.22 GiB/rank</text>
+  <text x="32" y="176" font-family="sans-serif" font-size="12" fill="#0f172a">MoE HLUT4 (EP2)</text>
+  <rect x="210" y="156" width="520" height="28" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="156" width="501" height="28" rx="4" fill="#0d9488"/>
+  <text x="721" y="175" font-family="monospace" font-size="12" fill="#0f172a">69.61 GiB/rank</text>
+  <text x="32" y="228" font-family="sans-serif" font-size="12" fill="#0f172a">1M BF16 KV (CP2)</text>
+  <rect x="210" y="208" width="520" height="28" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="208" width="31" height="28" rx="4" fill="#16a34a"/>
+  <text x="251" y="227" font-family="monospace" font-size="12" fill="#0f172a">4.42 GiB/rank</text>
+  <text x="32" y="280" font-family="sans-serif" font-size="12" fill="#0f172a">RoPE + Scratch</text>
+  <rect x="210" y="260" width="520" height="28" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="260" width="13" height="28" rx="4" fill="#7c3aed"/>
+  <text x="233" y="279" font-family="monospace" font-size="12" fill="#0f172a">1.9 GiB/rank</text>
+</svg>

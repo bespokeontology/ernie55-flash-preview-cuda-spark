@@ -1,0 +1,70 @@
+{
+  "schema": "bespoke-ontology.iso-technical-evidence.v1",
+  "controls_verified": [
+    "ISO/IEC 27001:2022 A.8.12",
+    "ISO/IEC 27001:2022 A.8.24",
+    "ISO/IEC 27001:2022 A.8.28",
+    "ISO/IEC 42001:2023 A.4.4",
+    "ISO/IEC 42001:2023 A.7.5",
+    "IEC 62304 Clause 5.1.7 Minimal-SOUP",
+    "NIST FIPS 205 Hash-Tree Manifest Integrity"
+  ],
+  "nist_fips_180_4_kat_pass": true,
+  "stateless_hash_tree_slhdsa_kat_pass": true,
+  "slhdsa_merkle_root": "14b404cac2ada4fbfd4992374bb002a16f0422edba8c4ea463f7ea0298d2bbf5",
+  "negative_contraband_elf_test_pass": true,
+  "openssh_pqc_99_pq_only": {
+    "file_found": true,
+    "kex_sntrup761_mlkem768_exact": true,
+    "ciphers_chacha20_aes256gcm_exact": true,
+    "macs_hmac_sha512_etm_exact": true,
+    "hostkeys_ed25519_exact": true,
+    "warn_weak_crypto_yes": true,
+    "overall_pass": true
+  },
+  "audited_elf64_binaries": [
+    {
+      "name": "ernie55_cuda_fe",
+      "arch": "x86_64",
+      "bytes": 6205544,
+      "sha256": "2f14bdff71dc3c6056b3e7ea11ac73507d78037bc619558806569ed318672371",
+      "sha512": "172b2490b388ef75c9686341ed04d0f9ff9818de9a7847da12274e247d9b4137a9dff38ed65d88198ccdb415488664a5d49d8dcb4bc986a560a0d06fc87eeb87",
+      "dt_needed_count": 8,
+      "dt_needed": ["libpcre2-8.so.0", "libcudart.so.13", "libnccl.so.2", "libstdc++.so.6", "libm.so.6", "libgomp.so.1", "libgcc_s.so.1", "libc.so.6"],
+      "undefined_dynsym_count": 195,
+      "forbidden_libs_count": 0,
+      "unmapped_soup_libs_count": 0,
+      "forbidden_symbols_count": 0,
+      "zero_egress_pass": true
+    },
+    {
+      "name": "ernie55_cuda_spark_linux_x86_64",
+      "arch": "x86_64",
+      "bytes": 6205544,
+      "sha256": "2f14bdff71dc3c6056b3e7ea11ac73507d78037bc619558806569ed318672371",
+      "sha512": "172b2490b388ef75c9686341ed04d0f9ff9818de9a7847da12274e247d9b4137a9dff38ed65d88198ccdb415488664a5d49d8dcb4bc986a560a0d06fc87eeb87",
+      "dt_needed_count": 8,
+      "dt_needed": ["libpcre2-8.so.0", "libcudart.so.13", "libnccl.so.2", "libstdc++.so.6", "libm.so.6", "libgomp.so.1", "libgcc_s.so.1", "libc.so.6"],
+      "undefined_dynsym_count": 195,
+      "forbidden_libs_count": 0,
+      "unmapped_soup_libs_count": 0,
+      "forbidden_symbols_count": 0,
+      "zero_egress_pass": true
+    },
+    {
+      "name": "ernie55_cuda_spark_linux_aarch64",
+      "arch": "aarch64",
+      "bytes": 6101768,
+      "sha256": "bc196549fa555b6ae366819a6f763de833ac883c4737ab9f1a9c1d047de796eb",
+      "sha512": "124badcc78a74f9c23515a5c032fd954355f4609888d277e4554b3ea605ea501147cc99111e9f55d5842bbade7bf94ae620817f9dbe4bea14f58333ccbf57d03",
+      "dt_needed_count": 9,
+      "dt_needed": ["libpcre2-8.so.0", "libcudart.so.13", "libnccl.so.2", "libstdc++.so.6", "libm.so.6", "libgomp.so.1", "libgcc_s.so.1", "libc.so.6", "ld-linux-aarch64.so.1"],
+      "undefined_dynsym_count": 208,
+      "forbidden_libs_count": 0,
+      "unmapped_soup_libs_count": 0,
+      "forbidden_symbols_count": 0,
+      "zero_egress_pass": true
+    }
+  ],
+  "overall_status": "PASS"
+}
