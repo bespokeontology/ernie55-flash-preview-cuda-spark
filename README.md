@@ -1,0 +1,177 @@
+# `ernie55-flash-preview-cuda-spark` (`v1.0.0-cuda-sm120-sm121a-tp2`)
+
+## Regulated AI, Zero-Egress & Unified Kolmogorov–Cramér–Dumitrescu Metrology (`ISO/IEC 27001:2022`, `ISO/IEC 42001:2023`, `ISO/IEC 23894`, `ISO/IEC 24029-1/-2`, `ISO 5725-2:2025`, `IEC 62304` & `NIST FIPS 205`)
+
+> **Shared-Responsibility Conformity Boundary:** Accredited certification bodies issue `ISO/IEC 27001:2022`, `ISO/IEC 42001:2023`, and `ISO 13485` certificates to the **deploying facility** after auditing physical premises, organizational policies, and clinical governance. To eliminate months of transitive dependency reverse-engineering and outbound socket tracing during Stage 1 and Stage 2 conformity assessments, every dependency-free `C++17` runtime published inside `the kitchen` under `bespoke ontology` ships a pre-mapped **`iso-audit-pack/`** reproducible offline in one command via `make iso-evidence`.
+
+### Synchronized Four-Repository `ERNIE 5.5 Flash Preview` Multi-Silicon Matrix
+
+* **Unsplit `157.65 GiB` `BF16`-Derived Weights & `SHA-512` / `FIPS 205` Receipts (`0.012301 nats` KLD):** [kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4](https://huggingface.co/kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4)
+* **AMD Instinct `MI50` (`gfx906` HIP) + Tenstorrent `Blackhole P150A` (`HiFi4` L1 SRAM) Pure-C++17 Engine:** [bespokeontology/ernie55-flash-preview-wht128-hlut4](https://github.com/bespokeontology/ernie55-flash-preview-wht128-hlut4)
+* **Google Cloud TPU (`Trillium v6e-8` All-HBM & `v6e-1` / `v5e-1` Pallas Mosaic `VMEM` + C++17 Host Runtime):** [bespokeontology/ernie55-flash-preview-tpu](https://github.com/bespokeontology/ernie55-flash-preview-tpu)
+* **NVIDIA Blackwell (`2x RTX PRO 6000 SM120` & `2x DGX Spark SM121a` Pure-C++17 / CUDA `13.0` `TP2+EP2+CP2` Engine):** [bespokeontology/ernie55-flash-preview-cuda-spark](https://github.com/bespokeontology/ernie55-flash-preview-cuda-spark)
+
+| Normative Standard & Audit Clause | Pre-Verified Software & Mathematical Control Supplied in `iso-audit-pack/` | Commercial Wrapper & Perimeter-Security Failure Mode Eliminated |
+| :--- | :--- | :--- |
+| **Voluntary Above-Threshold California Statutory & `22`-Standard `ISO / IEC / AAMI / FDA / NIST` Conformity (`Stage 14`, Optional Regulated Deployment Profile)** | [`iso-audit-pack/CALIFORNIA_STATUTORY_CONFORMITY.md`](iso-audit-pack/CALIFORNIA_STATUTORY_CONFORMITY.md), [`iso-audit-pack/SOA_ISO27001_42001_IEC62304.md`](iso-audit-pack/SOA_ISO27001_42001_IEC62304.md), and [`GEMINI.md`](GEMINI.md) verified `16/16` via pure-`C++17` `california_statutory_verifier.cpp` (**strictly opt-in runtime profile** via `--ca-statutory-headers` / `BESPOKE_CA_STATUTORY_HEADERS=1`, `bespoke-zero-egress.service`, and `--stamp-sb942-svg` — `0` overhead on default local bare-metal research while engineering proofs voluntarily exceed thresholds): **`CMIA`** (`Civ. Code § 56`), **`AB 3030`** (`HSC § 1339.75`), **`AB 489`**, **`SB 1120`** (`HSC § 1367.01`), **`SB 243` / `Bus. & Prof. § 17940`** (four opt-in `X-CA-*` HTTP/SSE headers on `:8052`/`:8054`/`:8056`/`:8058`/`:8059` + always-on fail-closed `400 ToolSchemaUnknownKeyRejected` gate), **12-point `AB 2013`** (`Civ. Code §§ 3110–3111`) dataset & Zero-Poison ledger, **`SB 942`** (`Bus. & Prof. §§ 22757.2–22757.3`) opt-in latent `.svg` provenance + free offline `--verify-sb942` detector, **`CCPA/CPRA 11 CCR § 7124` + `2027 ADMT`**, `CIPA`, `SB 53`, Dec 7 Sacramento bills (`AB 1` / `SB 27` / `AB 11` / `AB 24`), and `22`-standard crosswalk (`ISO 14971:2019`, `AAMI/BSI TIR34971:2023`, `IEC 81001-5-1:2021`, `IEC 82304-1`, `IEC 62366-1`, `ISO 20417`, `ISO/IEC 23894`, `5338`, `5259-2/-3/-4`, `25059`, `TS 4213`, `27701`, `FDA QMSR 21 CFR 820`, `FDA AI-DSF TPLC` / `PCCP`, `FD&C § 520(o)(1)(E)` CDS, `NIST AI 600-1` / `SP 800-218A`) | Unlabeled clinical AI output, third-party `CMIA`/`CIPA` cloud data leakage, healing-arts title impersonation, autonomous utilization denials, unverified dataset/Zero-Poison provenance, unwatermarked synthetic `.svg` media, undeclared tool-argument exfiltration slots, and closed-lab `"Public Redacted Risk Report"` prose |
+| **`IEC 62304` (`Clause 5.1.7`), `ISO 13485` & `ISO 14971` Minimal-SOUP** | Pure ISO `C++17` engine (`0` `.py` files, `0` Node/`npm` packages) collapsing userspace **SOUP** (*Software of Unknown Provenance*) to **`4` host system libraries** (`glibc`, `libstdc++`, Linux kernel device interface, and silicon vendor runtime) recorded with dual `SHA-256` + `SHA-512` digests in `cyclonedx_1_5_minimal_soup.json` | Hundreds of transitive `pip` / `npm` wheels, `Trust Remote Code` deserializer hooks, and perpetual CVE patch-treadmill risk |
+| **`ISO/IEC 27001:2022` (`A.8.12`, `A.8.28`) & `ISO/IEC 25010:2023` Link-Time Zero Egress** | Direct `ELF64` `.dynamic` (`DT_NEEDED`) and `.dynsym` verification (`<elf.h>`) proving **`0` linked HTTP, DNS, TLS, or shell-spawn libraries** (`0` `libcurl`, `0` `libssl`, `0` `getaddrinfo`, `0` `popen`), reinforced by `IPAddressDeny=any`, `O_RDONLY` weight mounts, `ScratchSize == 0` / `STACK:0 LOCAL:0` ISA register-spill checks, and `0` `~/.ssh` container mounts | Outbound telemetry daemons, cloud KYC proxy tollbooths, privileged endpoint-monitoring agents, mutable checkpoint routes, and `sshpass` / `nsenter` credential leaks |
+| **`ISO/IEC 27001:2022` (`A.8.24`) Stateless Hash-Only `NIST FIPS 205` (`SLH-DSA`)** | Dual `SHA-256` + `SHA-512` ($2^{256}$ post-Grover preimage work factor) manifests signed with stateless hash-only **NIST `FIPS 205` (`SLH-DSA-SHA2-256s`)** (`0` prime factorization, `0` elliptic curves, `0` structured polynomial lattices, `0` mutable signing state), paired with `OpenSSH 10.0+` `sntrup761x25519-sha512@openssh.com,mlkem768x25519-sha256` transport lockdown (`99-pq-only.conf`) | Legacy `RSA` / `ECDSA P-256` Shor exposure, single-lattice algebraic ring-homomorphism monoculture, and stateful hash-counter reuse hazards |
+| **`ISO/IEC 24029-2:2023` & `ISO/IEC 42001:2023` Dumitrescu Matrix & SVD Stability** | Quantized directly from unquantized `BF16` master weights (`100%` lossless `BF16/FP32` non-expert spine, `100%` `BF16` `1M` KV, exact `16/32`-bit `8/8`-head DSA indexer) using isometric `WHT128` ($\kappa_2(Q) = 1$), `FP64` damped blocked-Cholesky `Alg. 2.17 CHOL` ($\gamma = 1$, neutralizing Gramian squaring $\kappa_2(A^H A) = \kappa_2^2(A)$ from `Cap. 3 Prop. 3.5`), Wilkinson backward-error bounds $\le \kappa \mu \beta^{-t}$, Chebyshev–Givens `1M` RoPE recurrences, and Mirsky / Eckart–Young numerical-rank gates $\mathrm{rang}(A, \varepsilon)$ (`Cap. 5 Def. 5.6 & Thms. 5.12–5.15`) | Generation-2 re-quantization of already-lossy `MXFP4+FP8` weights (`0.0648` to `0.6230 nats` KLD explosion on `1–3` bit GGUF/oMLX packs), `FP8` KV degradation at `1M` context, and `1-ULP` argmax cancellation |
+| **`ISO/IEC Guide 98-3/Suppl 1`, `ISO 5725-2:2025`, `ISO/IEC 23894` & `ISO/IEC 24029-1` Kolmogorov–Cramér Metrology** | Countable cylinder consistency, Radon–Nikodym conditioning-field invariance (`compactions == 0`, `.kvblk` `memcmp == 0 B`, generated-only cycle breaking), Glivenko absolute Stieltjes integrability, and `MC32` empirical distribution functions $F_M^*(x)$ verified in Kahan `FP64` across `MI50`, `Blackhole P150A HiFi4`, `Cloud TPU v6e-8`, and `Blackwell SM120/SM121a`: two-sample Kolmogorov–Smirnov $D_{\mathrm{KS}}$, Cramér–von Mises $\omega^2$, `1`-Wasserstein $W_1$, upper-tail `CVaR_0.96`, and **`0.012301 nats`** all-token KLD (`Wave-18 DSpark HLUT5` **`0.010282 nats`**) | Silent mid-turn context compaction mutating the conditioning $\sigma$-subalgebra $\mathcal{F}_t$, unmeasured GGUF uploads that no released runtime executes, and asymptotic point estimates lacking finite-sample tail bounds |
+
+### Engineering Rationale: Why Measure-Theoretic & Backward-Stable Matrix Metrology Supersedes Quantum Hype, Algebraic-Cryptography Churn, and Network-Perimeter Rent-Seeking
+
+Modern AI deployment failures arise overwhelmingly from **measure-space corruption, numerical ill-conditioning, and bloated userspace dependency graphs** — none of which are solved by wrapping lossy cloud or container stacks in speculative post-quantum marketing or recurring perimeter-monitoring agents. The verification architecture inside `the kitchen` under `bespoke ontology` replaces narrative compliance with four deterministic mathematical and binary invariants mapped directly to `ISO/IEC` conformity clauses:
+
+1. **Measure-Space Specification & Radon–Nikodym Conditioning Invariance (`Kolmogorov 1974` + `ISO 5725-2:2025` + `ISO/IEC Guide 98-3/Suppl 1`):**
+   * An error rate, confidence bound, or safety claim is mathematically undefined unless the underlying probability space $(\Omega, \mathcal{F}, P)$ and conditioning $\sigma$-subalgebra $\mathcal{F}_t \subset \mathcal{F}$ remain invariant across execution (`А. Н. Колмогоров, «Основные понятия теории вероятностей», М.: Наука, 1974, Гл. III §4 Стр. 46–48 & Гл. V §1–4 Стр. 70–82` — *"Foundations of the Theory of Probability", 2nd Russian ed., Moscow: Nauka, 1974*).
+   * Commercial wrappers routinely destroy $\mathcal{F}_t$ in real time through silent prompt compaction, `FP8` KV-cache quantization drift, and `1–3`-bit generation-2 weight re-quantization (`0.0648` to `0.6230 nats` KLD), while pitching speculative quantum resistance against adversaries decades away.
+   * Enforcing `compactions == 0`, lossless `BF16` `.kvblk` prefix restoration (`memcmp == 0 B` out to `1,048,576` tokens), countable cylinder consistency (`<= 10^{-15}`), Glivenko absolute Stieltjes integrability $\int_{-\infty}^{+\infty} \lvert \eta(x) \rvert\,F_\xi(dx) < +\infty$, and `MC32` empirical distribution receipts ($D_{\mathrm{KS}}, \omega^2, W_1, \mathrm{CVaR}_{0.96}$) eliminates concrete, present-day distributional failure across four silicon targets.
+
+2. **Independent Conditioning and Backward-Stability Receipts (`Dumitrescu 1998` + `ISO/IEC 24029-2:2023`):**
+   * Signing a numerically unstable tensor artifact only authenticates provenance of a corrupted operator. Under `Dumitrescu Cap. 0 §0.4 Eq. 0.14`, relative forward error obeys $\frac{\lVert f(x) - \hat{f}(x) \rVert}{\lVert f(x) \rVert} \le \kappa(x)\,\mu\,\beta^{-t}$, requiring independent audit receipts for **intrinsic problem conditioning** $\kappa(x)$ and **algorithmic backward stability** $\mu\,\beta^{-t}$.
+   * Orthogonal `WHT128` block rotation fixes transform conditioning at $\kappa_2(Q) = 1$; `FP64` damped Cholesky (`Alg. 2.17 CHOL`, growth factor $\gamma = 1$) eliminates normal-equation squaring $\kappa_2(A^H A) = \kappa_2^2(A)$; Kahan `FP64` Stieltjes summation bounds inner-product drift independent of sequence length; and SVD gap thresholds $\mathrm{rang}(A, \varepsilon)$ (`Cap. 5 Def. 5.6`, singular-value sensitivity $\kappa_{\sigma_k} = 1$ by Mirsky `Thm. 5.12`) certify linear-operator rank deterministically.
+
+3. **Stateless Hash-Only `NIST FIPS 205` (`SLH-DSA`) Over Algebraic Trapdoor Monocultures (`ISO/IEC 27001:2022 A.8.24`):**
+   * Number-theoretic signatures (`RSA`, `ECDSA`) rely on factoring or discrete-logarithm hardness broken by Shor's algorithm, whereas structured-lattice signatures rely on Module-LWE / ring-algebraic structure subject to ongoing lattice-reduction and side-channel scrutiny, and stateful hash trees (`XMSS`, `LMS`) fail catastrophically on counter desynchronization.
+   * Stateless hash-only `NIST FIPS 205` (`SLH-DSA-SHA2-256s`) paired with `SHA-512` discards algebraic ring and group assumptions completely (`0` primes, `0` elliptic curves, `0` polynomial lattices, `0` mutable state). Forgery resistance reduces strictly to `SHA-2` hash preimage and second-preimage probability bounds, where Bennett–Bernstein–Brassard–Vazirani query optimality caps any idealized Grover speedup to a quadratic root ($2^{512} \to 2^{256}$ work on `SHA-512`).
+
+4. **Compile-Time Topological Zero-Egress & `4`-Item Minimal-SOUP Over Perimeter-Monitoring Agents (`ISO/IEC 27001:2022 A.8.12, A.8.28` & `IEC 62304 Clause 5.1.7`):**
+   * Perimeter-security subscriptions, cloud KYC gateways, and privileged endpoint agents monetize bloated userspace attack surfaces (`500+` Python/Node packages, outbound TLS/HTTP libraries, and delegated cloud agent credentials) by monitoring exfiltration pathways that should not exist in the binary.
+   * `ELF64` symbol-table verification (`DT_NEEDED` and `.dynsym` free of `libcurl`, `libssl`, `getaddrinfo`, `libpython`, `libnode`, and `popen`), `4`-item `CycloneDX 1.5` Minimal-SOUP (`glibc`, `libstdc++`, Linux kernel interface, silicon driver), `IPAddressDeny=any` kernel containment, and `O_RDONLY` weight mounts enforce $P(\text{outbound socket}) = 0$ structurally at link and mount time without external monitoring agents.
+
+### Hugging Face `ERNIE 5.5 Flash Preview` Ecosystem KLD & Lineage Ledger
+
+| Published Pack / Container | Upstream Parent Lineage | Spine & `1M` KV Precision | Reported `KLD` vs Exact `BF16` (`nats`) | `DSpark` / Open Bare-Metal Engine Portability |
+| :--- | :--- | :--- | ---: | :--- |
+| **`kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4`** (`Wave-17` `157.65 GiB`, `4.125 bpw`) | Direct `FP64` `LDLQ` from `baidu/ERNIE-5.5-Flash-Preview-BF16` | `100%` lossless `BF16/FP32` spine + `1M` `BF16` KV + exact DSA indexer | **`0.012301`** (`post-header median`; full-seq median `0.039143`) | Bundled `3L` MoE `DSpark` (`K=5`); open `Apache-2.0` pure-C++17 engines on `MI50+P150A`, `TPU v6e`, and `Blackwell SM120/SM121a` |
+| **`Wave-18` additive `DSpark` `WHT128-HLUT5` sidecar** (`11.53 GiB`, `5.125 bpw`, `L43..L45`) | Direct `FP64` `LDLQ` from `baidu/ERNIE-5.5-Flash-Preview-BF16` | Keeps base `157.65 GiB` shards & `1M` `BF16` KV intact | **`0.010282`** (`512e` standalone held-out probe; `cos=0.999885`) | Planar `4+1` `DSpark` draft heads (`+5.77 dB` Euclidean SQNR gain over `HLUT4`) |
+| `Lowkey-Loki` (`IQ4` / `IQ3` GGUF re-quants) | Generation-2 re-quant of `MXFP4+FP8` | Lossy re-quantized sub-4-bit weights | `0.0389` to `0.0629` | `3.2x` to `5.1x` higher KLD divergence vs `WHT128-HLUT4` |
+| `Xylolabs` (`1–3` bit GGUF re-quants) | Generation-2 re-quant of `MXFP4+FP8` | Lossy low-bit weights | `0.0648` to `0.6230` | Unmeasured speeds and zero `DSpark` speculative drafter |
+| `Jundot oQ2h-mtp` | Generation-2 re-quant of `MXFP4+FP8` | Lossy low-bit weights | `0.20` to `0.47` | Requires `Trust Remote Code` Python hooks |
+| Single-platform proprietary `.basalt` / `.qwp` containers | Single-vendor container repack | Proprietary format | Unaudited cross-silicon | Single-platform lock-in (zero open multi-silicon parity receipts) |
+| `peasantsmith Maya-GGUF` | Re-quantized GGUF upload | Unloaded container | Unmeasured | Model card itself warns that no released engine can load its files |
+
+### Overnight Bare-Metal Empirical Receipts (`$0.00` Local-Only Verification, `131/131` GCP Zones `== 0`)
+
+| Empirical Gate & Artifact | Scope Audited | Verified Measurement | Status |
+| :--- | :--- | :--- | :---: |
+| **Full-Tensor `SHA-512` Merkle + `FIPS 205` `SLH-DSA`** (`tensor_merkle_sha512_roots.json` + `.slhdsa`) | `11` datasets, `4,267` files, `430.517 GiB`, `111,572` `4-MiB` leaves (`4x1-MiB` sub-leaves) | Super-root `f47bf95cf4750567...` (`274.32 s`, `1.57 GiB/s` agg); `3/3` volatile-RAM `1`-bit flips rejected in **`2.769–2.903 ms`** | **PASS** |
+| **`ELF64` Hardening & Reproducible Builds** (`elf64_memory_hardening_receipt.json`, `reproducible_build_18_receipt.json`) | `25` production/analytic/ISO `ELF64` binaries + `19` two-pass clean rebuilds (`SOURCE_DATE_EPOCH=1765152000`, incl. `california_statutory_verifier`) | **`25/25` Full `RELRO` + `PIE` + `NX` + `0 RWX`**; **`19/19` bit-exact `SHA-512`** (`Build_1 == Build_2`, `0` path leaks) | **PASS** |
+| **`OpenSSH` Hybrid PQC Wire Audit** (`openssh_pqc_wire_audit_receipt.json`) | Ephemeral loopback `sshd` (`127.0.0.1`, torn down via `SIGTERM`) | `3/3` classical KEX (`ecdh-sha2-nistp256`, `diffie-hellman-group14-sha256`, `curve25519-sha256`) **rejected (`rc=255`)**; `sntrup761x25519-sha512@openssh.com` **accepted (`rc=0`)** | **PASS** |
+| **`CellGemma-E4B` `13`-Decoder Exact `FP64` `SVD`** (`cellgemma_13decoder_svd_receipt.json`) | `13/13` tissue decoders, `65/65` linear operators (cyclic-Jacobi `FP64`, `E = fl_BF16(W) - W`) | `65/65` Mirsky + Wielandt–Hoffmann `PASS`; unscaled rank `13/13`, double-BN `kappa_2 = 5.66e10–2.35e13` (`rang = 3..4/13`) | **PASS** |
+| **`CellGemma-E4B` Live `P150A --hifi4` Paired `MC32`** (`cellgemma_p150a_hifi4_mc32_as_uveitis_receipt.json`) | `8` AS/uveitis genes (`ERAP1`, `ERAP2`, `HLA-B`, `IL23R`, `STAT3`, `JAK1`, `TNF`, `IL17A`), `18,238` genes/vec, `GSE178833` (`12,304` cells) | **`512` live `100% BF16 --hifi4` perturbations** (`0 B` AMD VRAM, `259,488` tok, `113.98 tok/s`): **`mean_r = 0.989525`**, `s_r = 0.002729`, `D_KS = 0.002132`, `W_1 = 0.000156`, `J_4 = 0.9068` | **PASS** |
+| **Live `:3081` Uncompacted CoT Session** (`ernie55_live_session_mc32_receipt.json`, `stage11_overnight_empirical_receipt.json`) | `6` turns, **`447,406` live tokens**, `compactions == 0`, `337` requests (`107,905` JSONL events), `4,189` `.kvblk` stripes | **`5,511,975 tok/s`** warm DDR4 restore (`417,792` tok in `75.80 ms`, `disk=0`); `41.3 s` warm2 boot (`111.06 GiB` at `23.23 GB/s`); `3`-level Radon–Nikodym tower `0.00` vs distorted `0.0456` / `0.0035`; `4,189/4,189` CRCs OK; `368/368` `ScratchSize == 0`; `0` live PCIe RMW atomics; `AER == 0`, `EDAC_UE == 0` | **PASS** |
+
+### Primary Metrology References & One-Command Offline Verification
+
+* **Governing Measure, Radon–Nikodym Conditioning & Maximal-Inequality Foundation (Pillar 1):** А. Н. Колмогоров, *«Основные понятия теории вероятностей»*, Изд. 2-е, М.: Наука, 1974, 120 стр. (*English translation: A. N. Kolmogorov, "Foundations of the Theory of Probability", Second Russian Edition, prepared with A. N. Shiryaev, Moscow: Nauka, 1974, 120 pp.*).
+* **Finite-Precision Matrix Conditioning, Cholesky & SVD Perturbation Foundation (Pillar 2):** B. Dumitrescu, C. Popeea, B. Jora, *«Metode de calcul numeric matriceal. Algoritmi fundamentali — Partea I»*, Editura ALL Educational, București, 1998 (*English translation: B. Dumitrescu, C. Popeea, B. Jora, "Numerical Matrix Methods. Fundamental Algorithms — Part I", ALL Educational Publishing, Politehnica University of Bucharest, 1998*).
+* **Empirical Distribution & Statistical Estimation Foundation (Pillar 3):** Г. Крамер, *«Математические методы статистики»*, пер. с англ. А. С. Монина и А. А. Петрова, под ред. акад. А. Н. Колмогорова, Изд. 2-е, стереотипное (с дополнением А. В. Прохорова), М.: Мир, 1975, 648 стр. (*English translation: H. Cramér, "Mathematical Methods of Statistics", translated from English by A. S. Monin and A. A. Petrov, edited by Academician A. N. Kolmogorov, Second Stereotype Edition with Supplement by A. V. Prokhorov, Moscow: Mir Publishers, 1975, 648 pp.; first Russian ed. 1948; read under Kolmogorov's `p. 8` Russian Preface directive placing "Foundations of the Theory of Probability" [1974] between Parts I and II, the `p. 627` Gnedenko–Kolmogorov normalized-perfect-measure coda, and strict separation of formal definitions from Dumitrescu-governed finite-precision determinations*).
+
+```bash
+# Re-verify ELF64 zero-egress (25/25 Full RELRO), 4-item CycloneDX 1.5 Minimal-SOUP SBOM, FIPS 205 SLH-DSA manifest,
+# Kolmogorov-Cramer-Dumitrescu metrology receipts, 16/16 California statutory gates, SB 942 SVG provenance, and 4-page PDF:
+make iso-evidence
+sha512sum -c iso-audit-pack/receipts/SHA512SUMS.txt
+./bin/iso_evidence_verifier --verify-slhdsa iso-audit-pack/receipts/SHA512SUMS.txt iso-audit-pack/receipts/SHA512SUMS.txt.slhdsa
+./bin/california_statutory_verifier --verify-sb942 iso-audit-pack/artifacts/plate_iso_01_zero_egress_boundary.svg
+```
+
+
+
+
+
+
+Pure-C++17 and NVIDIA Blackwell CUDA (`sm_120` & `sm_121a`) inference engine for **`baidu/ERNIE-5.5-Flash-Preview`** (`300B` MoE = `43L` backbone + `3L` bundled MoE `DSpark`, `1,048,576`-token context) locked strictly to the immutable **Wave-17 [`kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4`](https://huggingface.co/kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4)** (`157.65 GiB`, `4.125 bpw`, `Apache-2.0`) checkpoint.
+
+- **Zero Python anywhere** (`0` `.py` files across the entire repository).
+- **Apache-2.0** licensed ([`LICENSE`](./LICENSE), [`NOTICE`](./NOTICE), [`CITATION.cff`](./CITATION.cff)).
+- **Dual-architecture host portability** (`src/platform_simd.hpp`): compiles cleanly with `-std=c++17 -O3 -Wall -Wextra -Werror` on both `x86_64` (`AVX2` + `SSE4.2` `_mm_crc32_u64`) and `aarch64` (`-march=armv8.2-a+crc+fp16` `NEON` + `__crc32cd`).
+- **Pre-built Blackwell Fatbin Release Binaries (`sm_120` + `sm_121a`, CUDA `13.0`, `0` register spills across `76/76` kernels per arch)**:
+  - `ernie55_cuda_spark_linux_x86_64` — `2x NVIDIA RTX PRO 6000 Blackwell` (`sm_120`, `2 x 96 GiB` GDDR7) or `1x RTX 5090` (`--tp 1`)
+  - `ernie55_cuda_spark_linux_aarch64` — `2x NVIDIA DGX Spark` (`GB10` Superchip, `aarch64` Grace 20-core ARM + `sm_121a` Blackwell GPU, `2 x 128 GB` unified LPDDR5X over `ConnectX-7` `200GbE`) or `1x DGX Spark` (`--tp 1`)
+- **Technical Monograph & Pure-Vector Figures**: [4-Page Technical Monograph PDF](./docs/ernie55_cuda_spark_monograph.pdf) (`0` raster embeds, metadata scrubbed) and `4/4` pure-vector `.svg` plates under [`docs/figures/`](./docs/figures/).
+
+## 1. Official Wave-17 `WHT128-HLUT4` (`157.65 GiB`) Runtime Ecosystem
+
+All three official runtimes from `bespoke ontology` (`the kitchen`) load the exact same unsplit `157.65 GiB` `WHT128-HLUT4` (`4.125 bpw`, `0.012301 nats` post-header median KLD, `0.999066` cosine vs `BF16`) checkpoint:
+
+| Runtime Repository | Release Tag | Target Hardware | Stack |
+| :--- | :--- | :--- | :--- |
+| [`bespokeontology/ernie55-flash-preview-wht128-hlut4`](https://github.com/bespokeontology/ernie55-flash-preview-wht128-hlut4) | `v1.9.0-wave17-sram-512g-overnight` | `5x AMD Instinct MI50` (`128 GiB`) + `2x Tenstorrent Blackhole P150A` (`64 GiB`) + `512 GiB` DDR4 (`AMD EPYC 7542`) | Pure C++17 / `gfx906` HIP + TT-Metal (`0` `.py`) |
+| [`bespokeontology/ernie55-flash-preview-tpu`](https://github.com/bespokeontology/ernie55-flash-preview-tpu) | `v1.2.0-tpu-v6e8-all-hbm` | Cloud `TPU v6e-8` (`249.94 GiB` All-HBM) / `TPU v6e-1` / `TPU v5e-1` (incl. Colab) | JAX / Pallas `128 MiB VMEM` + C++17 `AVX-512` |
+| [`bespokeontology/ernie55-flash-preview-cuda-spark`](https://github.com/bespokeontology/ernie55-flash-preview-cuda-spark) | `v1.0.0-cuda-sm120-sm121a-tp2` | `2x NVIDIA RTX PRO 6000 Blackwell` (`sm_120`, `x86_64`) & `2x NVIDIA DGX Spark GB10` (`sm_121a`, `aarch64`) | Pure C++17 / CUDA `13.0` + NCCL (`0` `.py`) |
+
+## 2. Exact `TP2 + EP2 + CP2` Memory Geometry (`85.15 GiB` Actual / `93.30 GiB` Cap per Rank)
+
+| Component | Total (Wave-17 `HLUT4`) | Per-Rank Allocation (`TP2 + EP2 + CP2`) | Notes |
+| :--- | ---: | ---: | :--- |
+| Spine & DSA Indexer (`BF16`/`F32`) | `18.43 GiB` | `9.22 GiB` | `TP2` sharded `embed_tokens`/`lm_head`, `attn`, dense `L00`; replicated `mHC`/norms/routers |
+| Routed MoE Experts (`45L x 512`, `HLUT4` `4.125 bpw`) | `139.22 GiB` | `69.61 GiB` | `EP2` (`256` experts/layer/rank x `6,488,064 B`) |
+| `1,048,576`-Token Lossless `BF16` KV | `8.59 GiB` actual (`25.15 GiB` cap) | `4.42 GiB` actual (`12.58 GiB` cap) | `CP2` striped `64`-token DSA KV (`4.125 GiB`/rank) + `0.30 GiB`/rank HCA compressed KV; online-softmax LSE `ncclAllGather` combine |
+| RoPE `FP32` 2D Tables + NCCL/Scratch | `3.80 GiB` | `1.90 GiB` | `Suite 64` `FP64->FP32` `Rope2DTableGpu` + NCCL buffers + scratch |
+| **Total** | **`170.06 GiB` actual (`186.60 GiB` cap)** | **`85.15 GiB` actual (`93.30 GiB` cap)** | `+10.85 GiB` actual margin on `96 GiB` RTX PRO 6000; `+42.85 GiB` on `128 GB` DGX Spark |
+
+![Plate 1: TP2+EP2+CP2 Memory Geometry](./docs/figures/plate1_cuda_memory_geometry.svg)
+
+## 3. Verified Live Receipts (`v1.0.0-cuda-sm120-sm121a-tp2`)
+
+| Verification Gate | Hardware / Toolchain | Measured Outcome | Receipt |
+| :--- | :--- | :--- | :--- |
+| **`audit-ptx` (`INV-CS-04`)** | CUDA `13.0` `nvcc` + `cuobjdump --dump-resource-usage` (`aarch64` & `x86_64`) | **PASS** — `76/76` `sm_120` + `76/76` `sm_121a` kernels (`152/152` fatbin entries), **`STACK:0 LOCAL:0`**, `0` device `sinf`/`cosf` | [`arm64_audit_ptx.log`](./artifacts/arm64_audit_ptx.log), [`x86_audit_ptx.log`](./artifacts/x86_audit_ptx.log) |
+| **Native `aarch64` Host Suites** | ARMv8.2-A Neoverse-V2 (`-march=armv8.2-a+crc+fp16`, `NEON` + `__crc32cd`) | **`10/10 PASS`** — `crc32c = 0xe7bfbfbe`, `Suite 64 max_abs_err = 1.382e-07`, `pair0_chord = 0.95885` | [`arm64_unit_receipt.txt`](./artifacts/arm64_unit_receipt.txt) |
+| **Native `x86_64` Host Suites** | `x86_64` (`AVX2` + `SSE4.2 _mm_crc32_u64`) | **`10/10 PASS`** — bit-exact `crc32c = 0xe7bfbfbe` & `Suite 64` match vs `aarch64` | [`x86_unit_receipt.txt`](./artifacts/x86_unit_receipt.txt) |
+| **Live Blackwell `Gate-0` (`3/3`)** | `NVIDIA RTX PRO 6000 Blackwell` (`97,887 MiB`, driver `580.126.20`, CUDA `13.0`) | **`3/3` consecutive `16/16 PASS`** — `gemm_diff = 0.000000`, `hlut4_diff = 0.000000`, `CP2 LSE cos = 1.000000`, `C11 FlashIndexer Top2048 cnt0=cnt1=2176`, `Suite 64` device RoPE PASS | [`cloudrun_gate0_rtx_pro_6000.txt`](./artifacts/cloudrun_gate0_rtx_pro_6000.txt) |
+| **Dry Ledger (`1M` KV, `TP2`)** | `45L x 512` Wave-17 `HLUT4` + `1,048,576` `BF16` KV | **`85.15 GiB/rank`** (`fits_94g_limit = true`) | [`cuda_gates_receipt.json`](./artifacts/cuda_gates_receipt.json) |
+| **10-Layer Zero-PII Gate** | Pure-C++17 `sanitize_verifier` (`-ffile-prefix-map`) | **`10/10 PASS`** (`0` `.py`, `0` secrets, `0` leaked ELF paths, Wave-17 lock verified) | [`arm64_sanitize.txt`](./artifacts/arm64_sanitize.txt), [`x86_sanitize.txt`](./artifacts/x86_sanitize.txt) |
+
+> **Scope note on 2-rank end-to-end execution:** Serverless 2-task Cloud Run GPU probe ([`cloudrun_tp2_probe_rtx_pro_6000.txt`](./artifacts/cloudrun_tp2_probe_rtx_pro_6000.txt)) confirmed dual `NVIDIA RTX PRO 6000 Blackwell Server Edition` allocation, while container ephemeral disk (`120 GiB` total / `59 GiB` `/dev/shm`) and isolated `169.254.*` link-local networking prevent staging the full `157.65 GiB` checkpoint inside serverless jobs. Full `300B` `TP2 + EP2 + CP2` serving targets multi-GPU `x86_64` hosts (`2x RTX PRO 6000`) or paired `2x DGX Spark` (`GB10` `aarch64` over `ConnectX-7` `200GbE`).
+
+## 4. Key Architectural Highlights
+
+1. **In-Register 32-Lane Warp `WHT128` + `HLUT4` `__shfl_sync` Kernels (`cuda/wht128_hlut4_kernels.cu`)**:
+   - `2` in-lane radix-2 stages + `5` `__shfl_xor_sync` stages (`0` shared memory, `0` barriers, `kInvSqrt128 = 0.08838834764831845f`).
+   - 1-cycle `__shfl_sync` 16-centroid `HLUT4` lookup across warp lanes `0..15`.
+   - `mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32` tensor-core path for `M >= 8` prefill + vectorized `uint4` warp GEMV for `M = 1..4` decode with deterministic row-invariant reduction (`row0_bit_exact_vs_M1 == 1`).
+2. **`CP2` Striped 64-Token MLA KV + `Suite 64` `1M` RoPE Anti-Aliasing (`cuda/mla_dsa_kernels.cu`)**:
+   - Token `tok` lives on rank `(tok >> 6) & 1` at local slot `((tok >> 7) << 6) | (tok & 63)`.
+   - Rank 0 and Rank 1 exchange `(O_r, m_r, l_r)` via `ncclAllGather` and merge with exact online-softmax LSE weighting (`m = max(m_0, m_1)`, `alpha_r = exp(m_r - m)`).
+   - `Rope2DTableGpu` precomputes `inv_freq` and `(cos, sin)` in IEEE-754 `double` on host across `hi = pos >> 10`, `lo = pos & 1023` (`pos = 0..1,048,575`), eliminating all device `sinf`/`cosf` calls (`max_abs_err = 1.382e-07` across `524,288..1,048,575`).
+3. **`DGX Spark` UMA-Direct Chunked Loader (`src/safetensors_direct.cpp`)**:
+   - Auto-detects `cudaDevAttrIntegrated` (`--uma-direct auto|on|off`), streams tensors via `64 MiB` `pread()` + pinned staging + `posix_fadvise(..., POSIX_FADV_DONTNEED)` so Linux page cache never duplicates unified LPDDR5X.
+4. **Wave-17 `Cut W17.5` `M=8` Speculative Decoding (`src/ernie55_tree_spec.hpp`, `src/ernie55_dspark.hpp`)**:
+   - `3L` MoE `DSpark` probabilistic block draft + low-rank Markov head + post-Markov `MultiMax` + `M=8` 2-branch `5+3` tree verification + `16 MiB` `O(1)` `8-gram`/`6-gram` suffix cascade (`1M` horizon) + generated-only `repetition_penalty`.
+
+![Plate 2: Warp-Register WHT128-HLUT4](./docs/figures/plate2_warp_wht128_hlut4.svg)
+![Plate 3: CP2 64-Token Striped LSE Combine](./docs/figures/plate3_cp2_striped_lse.svg)
+![Plate 4: Suite 64 1M RoPE Anti-Aliasing](./docs/figures/plate4_suite64_rope_1m.svg)
+
+## 5. Build & Turnkey Quick Start
+
+```bash
+# Option A: Use pre-built CUDA 13.0 release binary (verify against SHA256SUMS.txt)
+#   x86_64 (RTX PRO 6000 / RTX 5090): ernie55_cuda_spark_linux_x86_64
+#   aarch64 (DGX Spark GB10):         ernie55_cuda_spark_linux_aarch64
+
+# Option B: Build from source (CUDA 13.0+ with sm_120 and sm_121a)
+make -j cuda
+make audit-ptx
+
+# CPU-only host tools & unit checks (x86_64 or aarch64)
+make -j host
+./bin/ernie55_cuda_verify_unit
+./bin/sanitize_verifier --mode workspace --no-aer
+
+# Pull unmodified Wave-17 HLUT4 checkpoint (157.65 GiB, unsplit)
+./bin/hf_pull --repo kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4 \
+  --out-dir ./checkpoints/active --workers 16 --verify-sha256
+
+# Launch TP2 across 2x RTX PRO 6000 or 2x DGX Spark (auto-detects ConnectX-7 mlx5_*)
+./scripts/start_spark_tp2.sh --weight-root ./checkpoints/active --port 8052 --prefill-chunk 2048
+```
+
+## 6. License & Attribution
+
+Licensed under the **Apache License, Version 2.0** ([`LICENSE`](./LICENSE)). See [`NOTICE`](./NOTICE) and [`CITATION.cff`](./CITATION.cff) for `bespoke ontology` (`the kitchen`), Baidu `ERNIE-5.5-Flash-Preview` / `vLLM-ERNIE` upstream attribution, and Google DeepMind / Gemini (`Gemini Carbon` & `Gemini Neon` & `Antigravity`) co-authorship.

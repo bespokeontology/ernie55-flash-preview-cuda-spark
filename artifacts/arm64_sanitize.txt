@@ -1,0 +1,11 @@
+[PASS] Layer 1  (Zero .py/.env/config.yaml/.key/.part): hits=0
+[PASS] Layer 2  (Secrets/API Keys, 37 files): hits=0
+[PASS] Layer 3  (Username/Home/RealName/Host/GCP-ID): hits=0
+[PASS] Layer 4  (Emails/Phone Numbers): hits=0
+[PASS] Layer 5  (Private/Tailscale IPs/MACs/Serials): hits=0
+[PASS] Layer 6  (Terminology, Zero Wall-$ & INV-CS-02 Wave-17 Lock): hits=0
+[PASS] Layer 7  (ELF Binary Path/Prefix Scrub, 9 ELFs): leaks=0
+[PASS] Layer 8  (PNG IHDR/IDAT/IEND-Only Strip, 0 PNGs): bad=0
+[PASS] Layer 9  (/dev/shm Scrub + PCIe AER): bad=0
+[PASS] Layer 10 (Apache-2.0 + Build Artifacts [workspace], 0 splits): missing=0
+=== ERNIE-5.5 CUDA/SPARK 10-LAYER ZERO-PII VERIFIER [workspace]: 10/10 PASS (failures=0) ===

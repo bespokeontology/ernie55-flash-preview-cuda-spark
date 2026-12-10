@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340">
+  <rect x="0" y="0" width="820" height="340" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="18" y="16" width="784" height="42" rx="6" fill="#0f172a"/>
+  <text x="32" y="42" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">Plate 2: Blackwell SM120/SM121a Warp-Register WHT128-HLUT4</text>
+  <text x="32" y="80" font-family="sans-serif" font-size="12" fill="#334155">76/76 kernels STACK:0 LOCAL:0 on sm_120 &amp; sm_121a; Gate-0 3/3 16/16 PASS</text>
+  <rect x="30" y="130" width="172" height="86" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="116" y="178" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1e3a8a">32-Lane WHT128 (0 LDS)</text>
+  <path d="M 202 173 L 225 173" stroke="#2563eb" stroke-width="2"/>
+  <rect x="225" y="130" width="172" height="86" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="311" y="178" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1e3a8a">1-Cycle __shfl_sync LUT</text>
+  <path d="M 397 173 L 420 173" stroke="#2563eb" stroke-width="2"/>
+  <rect x="420" y="130" width="172" height="86" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="506" y="178" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1e3a8a">mma.sync m16n8k16 (M>=8)</text>
+  <path d="M 592 173 L 615 173" stroke="#2563eb" stroke-width="2"/>
+  <rect x="615" y="130" width="172" height="86" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="701" y="178" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1e3a8a">Canonical 10-Slot (M<=8)</text>
+</svg>
