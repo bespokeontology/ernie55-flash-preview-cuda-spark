@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340">
+  <rect x="0" y="0" width="820" height="340" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="18" y="16" width="784" height="42" rx="6" fill="#0f172a"/>
+  <text x="32" y="42" font-family="sans-serif" font-size="15" font-weight="700" fill="#ffffff">Plate 4: Suite 64 FP64-&gt;FP32 1M RoPE Phase Anti-Aliasing</text>
+  <text x="32" y="80" font-family="sans-serif" font-size="12" fill="#334155">pos = 524,288 .. 1,048,575: max_abs_err = 1.382e-07, pair0 chord = 0.95885 (0 device trig)</text>
+  <path d="M 60 260 L 760 260 M 60 110 L 60 260" stroke="#64748b" stroke-width="1.5" fill="none"/>
+  <path d="M 60 245 Q 240 242 420 241 T 760 240" stroke="#16a34a" stroke-width="3" fill="none"/>
+  <path d="M 60 230 Q 240 190 420 155 T 760 115" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4" fill="none"/>
+  <text x="420" y="228" font-family="sans-serif" font-size="11" fill="#15803d">Suite 64 FP64-&gt;FP32 2D RoPE (max err &lt;= 2e-6 across 524K..1M)</text>
+  <text x="420" y="138" font-family="sans-serif" font-size="11" fill="#b91c1c">Naive FP32 inv_freq drift (~0.031 rad aliasing)</text>
+</svg>
