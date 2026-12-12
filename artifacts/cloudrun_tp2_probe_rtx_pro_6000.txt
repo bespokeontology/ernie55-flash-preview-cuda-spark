@@ -1,0 +1,54 @@
+Creating Cloud Run job [ernie55-cuda-tp2-probe] in project [<REDACTED_GCP_PROJECT>] region [<REDACTED_REGION>]
+Creating job...
+Done.
+Job [ernie55-cuda-tp2-probe] has successfully been created.
+
+To execute this job, use:
+gcloud run jobs execute ernie55-cuda-tp2-probe
+Creating execution...
+Provisioning resources........................done
+Starting execution..............................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................done
+Running execution.....................................................................................................................................................................................................................................................................................done
+Done.
+Execution [ernie55-cuda-tp2-probe-<REDACTED_EXEC>] has successfully completed.
+
+View details about this execution by running:
+gcloud run jobs executions describe ernie55-cuda-tp2-probe-<REDACTED_EXEC>
+
+Or visit https://console.cloud.google.com/run/jobs/executions/details/<REDACTED_REGION>/ernie55-cuda-tp2-probe-<REDACTED_EXEC>?project=<REDACTED_PROJECT_NUM>
+
+
+
+
+
+/bin/bash: echo TASK=$CLOUD_RUN_TASK_INDEX; df -h /dev/shm /; free -h; hostname -I; nvidia-smi -L: No such file or directory
+/bin/bash: echo TASK=$CLOUD_RUN_TASK_INDEX; df -h /dev/shm /; free -h; hostname -I; nvidia-smi -L: No such file or directory
+Container called exit(127).
+Container called exit(127).
+
+
+
+
+
+
+TASK=1 HOST=169.254.8.1 169.254.9.1 169.254.169.1 <REDACTED_ULA_IPV6> 
+Filesystem      Size  Used Avail Use% Mounted on
+none             59G     0   59G   0% /dev/shm
+none            120G     0  120G   0% /
+TASK=0 HOST=169.254.8.1 169.254.9.1 169.254.169.1 <REDACTED_ULA_IPV6> 
+Filesystem      Size  Used Avail Use% Mounted on
+none             59G     0   59G   0% /dev/shm
+none            120G     0  120G   0% /
+               total        used        free      shared  buff/cache   available
+Mem:           117Gi       1.4Gi       117Gi          0B        10Mi       116Gi
+Swap:             0B          0B          0B
+               total        used        free      shared  buff/cache   available
+Mem:           117Gi       1.4Gi       117Gi          0B        10Mi       116Gi
+Swap:             0B          0B          0B
+GPU 0: NVIDIA RTX PRO 6000 Blackwell Server Edition (UUID: <REDACTED_GPU_UUID_0>)
+GPU 0: NVIDIA RTX PRO 6000 Blackwell Server Edition (UUID: <REDACTED_GPU_UUID_1>)
+Container called exit(0).
+Container called exit(0).
+
+[TP2-PROBE-CLEANUP] Cleaning up ernie55-cuda-tp2-probe...
+[TP2-PROBE-CLEANUP] Jobs in <REDACTED_REGION>: 0
