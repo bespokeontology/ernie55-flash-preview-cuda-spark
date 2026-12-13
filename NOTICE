@@ -1,0 +1,30 @@
+ERNIE-5.5-Flash-Preview CUDA & DGX Spark Pure-C++17/CUDA Engine (Wave-17 WHT128-HLUT4)
+Release: v1.0.0-cuda-sm120-sm121a-tp2
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 bespoke ontology (the kitchen)
+
+Licensed under the Apache License, Version 2.0 (the "License").
+
+This product includes software, configuration, tokenizer assets, and quantized
+model weights derived from baidu/ERNIE-5.5-Flash-Preview-BF16 and
+baidu/vLLM-ERNIE:
+  Copyright 2026 Baidu, Inc. All Rights Reserved.
+  Licensed under the Apache License, Version 2.0.
+
+Co-authorship Attribution:
+  Engine architecture, pure-C++17 host runtime, Blackwell SM120 (RTX PRO 6000 /
+  RTX 5090) & SM121a (DGX Spark GB10 aarch64) CUDA warp-register WHT128-HLUT4
+  and CP2+TP2+EP2 MLA/DSA kernels, chunked pread safetensors direct loader,
+  HTTP/2 range downloader, Suite 64 1M FP64->FP32 RoPE anti-aliasing, and
+  10-layer Zero-PII verification suite co-authored by bespoke ontology
+  (the kitchen), Baidu ERNIE 5.5 Flash Preview, and Google Gemini
+  (Google DeepMind, Gemini Carbon & Gemini Neon & Antigravity).
+
+Modification Notice (Apache License, Version 2.0, Section 4(b)):
+  Locked strictly to the immutable Wave-17 WHT128-HLUT4 (4.125 bpw) checkpoint
+  (kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4, commit
+  915add6173f4724b59a6748001ef63ed9527df6c, 157.65 GiB across 42 backbone + 3
+  DSpark MoE layers = 23,040 routed experts) with Cut W17.5 M=8 2-branch
+  speculative tree verification, CP2 64-token striped BF16 MLA KV cache with
+  online-softmax LSE combine, and Suite 64 FP64->FP32 1,048,576-context RoPE
+  phase anti-aliasing.
