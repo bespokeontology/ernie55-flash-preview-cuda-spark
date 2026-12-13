@@ -1,0 +1,106 @@
+
+
+
+=== CLOUD RUN GPU ENV INFO ===
+Linux localhost 6.18.60 #1 SMP Fri Nov 6 01:00:46 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Filesystem      Size  Used Avail Use% Mounted on
+none             40G     0   40G   0% /dev/shm
+none             80G     0   80G   0% /
+               total        used        free      shared  buff/cache   available
+Mem:            78Gi       1.1Gi        77Gi          0B        10Mi        77Gi
+Swap:             0B          0B          0B
+Sun Dec  6 15:26:10 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.126.20             Driver Version: 580.126.20     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA RTX PRO 6000 Blac...    Off |   00000000:00:09.0 Off |                    0 |
+| N/A   30C    P0             56W /  600W |       0MiB /  97887MiB |      3%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+=== LIB CHECK ===
+	linux-vdso.so.1 (0x00007fba45dc9000)
+	libpcre2-8.so.0 => /lib/x86_64-linux-gnu/libpcre2-8.so.0 (0x00007fba4576c000)
+	libcudart.so.13 => /usr/local/cuda-13.0/lib64/libcudart.so.13 (0x00007fba45400000)
+	libnccl.so.2 => /lib/x86_64-linux-gnu/libnccl.so.2 (0x00007fba39400000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007fba39182000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fba45317000)
+	libgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1 (0x00007fba45714000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fba456e6000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fba38f6f000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007fba45dcb000)
+	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007fba456e1000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fba456dc000)
+	librt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x00007fba456d7000)
+=== GATE-0 PASS 1/3 ===
+=== ERNIE-5.5 CUDA/Spark Unit Verification (arch=x86_64-avx2-sse42, mode=cuda+host) ===
+[PASS] C01_Wave17_HLUT4_Geometry_And_Ledger — rank_gib=85.15 GiB (<=94.0 GiB), expert=6488064 B, tree_M=8
+[PASS] C02_SIMD_CRC32C_Combine_And_BF16 — x86_64-avx2-sse42 crc32c=0xe7bfbfbe
+[PASS] C03_SafetensorsDirect_Chunked_Pread — 300000 B across 5x64KiB chunks exact
+[PASS] C04_C05_WHT128_Orthonorm_And_HLUT4_LUT16 — energy_err=0.000000, mse=0.009501
+[PASS] C07_SiTU_GLU_And_MultiMax
+[PASS] C08_mHC_Sinkhorn20_DoublyStochastic
+[PASS] C09_CutW17_5_M8_TwoBranch_TreeMask
+[PASS] C10_CP2_Striped64_LSE_Combine — cos=1.000000
+[PASS] C12_Ngram1M_And_GeneratedOnly_RepPenalty
+[PASS] Suite64_1M_RoPE_AntiAliasing_524288_1048575 — max_abs_err=1.382e-07 (<=2e-6), pair0_chord=[0.95885, 0.95885]
+[PASS] C04_CUDA_WarpWHT128_BitFidelity — max_bf16_diff=0.014375
+[PASS] C05_CUDA_SiTU_GLU_BitFidelity — max_bf16_diff=0.007582
+[PASS] C06_CUDA_BF16_MMA_And_HLUT4_GEMV_vs_MMA — gemm_diff=0.000000, hlut4_diff=0.000000
+[PASS] Suite64_CUDA_Device_RoPE_1M — max_err=0.001917
+[PASS] C11_CUDA_FlashIndexer_Top2048_CP2 — cnt0=2176, cnt1=2176
+[PASS] C10_C12_CUDA_CP2_NullSafe_And_DSpark_SWA_Run
+=== UNIT SUMMARY: 16 PASS, 0 FAIL ===
+=== GATE-0 PASS 2/3 ===
+=== ERNIE-5.5 CUDA/Spark Unit Verification (arch=x86_64-avx2-sse42, mode=cuda+host) ===
+[PASS] C01_Wave17_HLUT4_Geometry_And_Ledger — rank_gib=85.15 GiB (<=94.0 GiB), expert=6488064 B, tree_M=8
+[PASS] C02_SIMD_CRC32C_Combine_And_BF16 — x86_64-avx2-sse42 crc32c=0xe7bfbfbe
+[PASS] C03_SafetensorsDirect_Chunked_Pread — 300000 B across 5x64KiB chunks exact
+[PASS] C04_C05_WHT128_Orthonorm_And_HLUT4_LUT16 — energy_err=0.000000, mse=0.009501
+[PASS] C07_SiTU_GLU_And_MultiMax
+[PASS] C08_mHC_Sinkhorn20_DoublyStochastic
+[PASS] C09_CutW17_5_M8_TwoBranch_TreeMask
+[PASS] C10_CP2_Striped64_LSE_Combine — cos=1.000000
+[PASS] C12_Ngram1M_And_GeneratedOnly_RepPenalty
+[PASS] Suite64_1M_RoPE_AntiAliasing_524288_1048575 — max_abs_err=1.382e-07 (<=2e-6), pair0_chord=[0.95885, 0.95885]
+[PASS] C04_CUDA_WarpWHT128_BitFidelity — max_bf16_diff=0.014375
+[PASS] C05_CUDA_SiTU_GLU_BitFidelity — max_bf16_diff=0.007582
+[PASS] C06_CUDA_BF16_MMA_And_HLUT4_GEMV_vs_MMA — gemm_diff=0.000000, hlut4_diff=0.000000
+[PASS] Suite64_CUDA_Device_RoPE_1M — max_err=0.001917
+[PASS] C11_CUDA_FlashIndexer_Top2048_CP2 — cnt0=2176, cnt1=2176
+[PASS] C10_C12_CUDA_CP2_NullSafe_And_DSpark_SWA_Run
+=== UNIT SUMMARY: 16 PASS, 0 FAIL ===
+=== GATE-0 PASS 3/3 ===
+=== ERNIE-5.5 CUDA/Spark Unit Verification (arch=x86_64-avx2-sse42, mode=cuda+host) ===
+[PASS] C01_Wave17_HLUT4_Geometry_And_Ledger — rank_gib=85.15 GiB (<=94.0 GiB), expert=6488064 B, tree_M=8
+[PASS] C02_SIMD_CRC32C_Combine_And_BF16 — x86_64-avx2-sse42 crc32c=0xe7bfbfbe
+[PASS] C03_SafetensorsDirect_Chunked_Pread — 300000 B across 5x64KiB chunks exact
+[PASS] C04_C05_WHT128_Orthonorm_And_HLUT4_LUT16 — energy_err=0.000000, mse=0.009501
+[PASS] C07_SiTU_GLU_And_MultiMax
+[PASS] C08_mHC_Sinkhorn20_DoublyStochastic
+[PASS] C09_CutW17_5_M8_TwoBranch_TreeMask
+[PASS] C10_CP2_Striped64_LSE_Combine — cos=1.000000
+[PASS] C12_Ngram1M_And_GeneratedOnly_RepPenalty
+[PASS] Suite64_1M_RoPE_AntiAliasing_524288_1048575 — max_abs_err=1.382e-07 (<=2e-6), pair0_chord=[0.95885, 0.95885]
+[PASS] C04_CUDA_WarpWHT128_BitFidelity — max_bf16_diff=0.014375
+[PASS] C05_CUDA_SiTU_GLU_BitFidelity — max_bf16_diff=0.007582
+[PASS] C06_CUDA_BF16_MMA_And_HLUT4_GEMV_vs_MMA — gemm_diff=0.000000, hlut4_diff=0.000000
+[PASS] Suite64_CUDA_Device_RoPE_1M — max_err=0.001917
+[PASS] C11_CUDA_FlashIndexer_Top2048_CP2 — cnt0=2176, cnt1=2176
+[PASS] C10_C12_CUDA_CP2_NullSafe_And_DSpark_SWA_Run
+=== UNIT SUMMARY: 16 PASS, 0 FAIL ===
+=== DRY LEDGER ===
+[GATES] Wave-17 TP2 per-rank footprint (1048576 KV): 85.15 GiB (limit <= 94.00 GiB)
+GATE0_ALL_DONE
+Container called exit(0).
+
