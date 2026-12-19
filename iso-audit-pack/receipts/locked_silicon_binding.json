@@ -1,0 +1,17 @@
+{
+  "repository": "bespokeontology/ernie55-flash-preview-cuda-spark",
+  "release_tag": "v1.0.1-iso-kolmogorov-dumitrescu",
+  "checkpoint": "kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4",
+  "upstream_parent": "baidu/ERNIE-5.5-Flash-Preview-BF16",
+  "source_receipt": "artifacts/cuda_gates_receipt.json",
+  "source_receipt_sha256": "104f29375948f6192d2d362867d9de9e370e24d57d7ad5fc7ff656208a15857a",
+  "tp_size": 2,
+  "max_kv_tokens": 1048576,
+  "total_rank_gib": 85.1545917029,
+  "fits_94g_limit": true,
+  "architectures_audited": ["x86_64 (sm_120)", "aarch64 (sm_121a)"],
+  "post_header_median_kld_nats": 0.012301,
+  "ptxas_stack_bytes": 0,
+  "ptxas_local_bytes": 0,
+  "cloud_spend_usd": 0.0
+}

@@ -1,0 +1,12 @@
+=== ERNIE-5.5 CUDA/Spark Unit Verification (arch=aarch64-neon-crc32cd, mode=cpu-host) ===
+[PASS] C01_Wave17_HLUT4_Geometry_And_Ledger — rank_gib=85.15 GiB (<=94.0 GiB), expert=6488064 B, tree_M=8
+[PASS] C02_SIMD_CRC32C_Combine_And_BF16 — aarch64-neon-crc32cd crc32c=0xe7bfbfbe
+[PASS] C03_SafetensorsDirect_Chunked_Pread — 300000 B across 5x64KiB chunks exact
+[PASS] C04_C05_WHT128_Orthonorm_And_HLUT4_LUT16 — energy_err=0.000000, mse=0.009501
+[PASS] C07_SiTU_GLU_And_MultiMax
+[PASS] C08_mHC_Sinkhorn20_DoublyStochastic
+[PASS] C09_CutW17_5_M8_TwoBranch_TreeMask
+[PASS] C10_CP2_Striped64_LSE_Combine — cos=1.000000
+[PASS] C12_Ngram1M_And_GeneratedOnly_RepPenalty
+[PASS] Suite64_1M_RoPE_AntiAliasing_524288_1048575 — max_abs_err=1.382e-07 (<=2e-6), pair0_chord=[0.95885, 0.95885]
+=== UNIT SUMMARY: 10 PASS, 0 FAIL ===
